@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Plan Karo</title>
-  <meta name="description" content="Official Google Play Privacy Policy for Plan Karo (com.aistudio.taskflow.mzrkqp) — Tasks, Daily Habits, Routines, and Voice Notes." />
+  <meta name="description" content="Official Google Play Privacy Policy for Plan Karo (com.aistudio.taskflow.mzrkqp) — Tasks, Daily Habits, Routines, Focus Timer, and Voice Notes." />
   <style>
     :root {
       --bg: #081214;
@@ -275,7 +275,7 @@
         </div>
         <div class="meta-item">
           <strong>Effective Date</strong>
-          <span>November 16, 2026</span>
+          <span>December 18, 2026</span>
         </div>
         <div class="meta-item">
           <strong>Developer Contact</strong>
@@ -302,7 +302,7 @@
     <section id="overview" class="card">
       <h2>1. Overview &amp; Scope</h2>
       <p>
-        Plan Karo ("we", "our", or "the App") is a personal productivity application designed to help you manage daily tasks, notes, checklists, habits, routines, voice memos, and reminders.
+        Plan Karo ("we", "our", or "the App") is a personal productivity application designed to help you manage daily tasks, notes, checklists, habits, routines, focus sessions, voice memos, and reminders.
       </p>
       <p>
         We respect your privacy and follow a <strong>local-first architecture</strong>. Plan Karo does not require account registration or login, and we do not operate our own backend servers to collect, sell, rent, or trade your personal productivity records.
@@ -312,14 +312,14 @@
     <section id="local-storage" class="card">
       <h2>2. Information Stored Locally on Your Device</h2>
       <p>
-        All personal productivity content you create in Plan Karo is stored locally on your Android device inside application-private storage (Android Room SQLite database and private SharedPreferences):
+        All personal productivity content you create in Plan Karo is stored locally on your Android device inside application-private storage (Android Room SQLite database, DataStore, and private SharedPreferences):
       </p>
       <ul>
-        <li><strong>Tasks, Categories &amp; Schedules:</strong> Task titles, notes, priorities, custom categories, due dates, repeat schedules, completion status, and reminder/alarm preferences.</li>
+        <li><strong>Tasks, Categories &amp; Schedules:</strong> Task titles, notes, priorities, custom categories, due dates, repeat schedules, completion status, Home Screen Widget summaries, and reminder/alarm preferences.</li>
         <li><strong>Notes &amp; Checklists:</strong> Personal notes, checklist items, and any action items you save.</li>
         <li><strong>Daily Habits &amp; Routines:</strong> Habit definitions, streaks, check-in records, and Morning/Afternoon/Evening routine settings.</li>
-        <li><strong>Voice Notes &amp; Attached Images:</strong> Audio recordings you explicitly record inside the App and references/copies of photos you choose via the Android Photo Picker.</li>
-        <li><strong>App Preferences:</strong> Legal acceptance status, alarm settings, quote preferences, and notification nudge preferences.</li>
+        <li><strong>Voice Notes, Custom Sounds &amp; Attached Images:</strong> Audio voice notes, custom notification/alarm audio tones, on-device generated spoken voice alerts, and copies of photos you choose via the Android Photo Picker.</li>
+        <li><strong>App Preferences &amp; Security:</strong> Legal acceptance status, alarm customization, Focus Timer stats, optional device-lock setting (using your Android device lock screen without storing PIN/biometric data), and notification preferences.</li>
       </ul>
       <p>
         If you enable Android system backup on your device, Android OS Backup may back up eligible local app data to your personal Google Drive under Google's standard Android backup controls.
@@ -331,19 +331,19 @@
       <p>Plan Karo requests only permissions strictly required to deliver its features:</p>
       <ul>
         <li>
-          <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only to show your scheduled task reminders, daily routine notifications, and optional morning/afternoon/evening check-in nudges.
+          <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only to show your scheduled task reminders, daily habit/routine alerts, Focus Timer completions, and optional daily check-in or special-day notifications.
         </li>
         <li>
-          <strong>Exact Alarms, Wake Lock &amp; Vibration (<code>SCHEDULE_EXACT_ALARM</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Used solely to trigger timely task and routine alarms when you enable alarm reminders.
+          <strong>Exact Alarms, Wake Lock &amp; Vibration (<code>SCHEDULE_EXACT_ALARM</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Used solely to trigger timely task, habit, and routine reminders when you enable them.
         </li>
         <li>
-          <strong>Foreground Service Alarm Playback (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used strictly when your scheduled Task Alarm triggers to keep alarm audio playing reliably with an active, user-controllable notification (Dismiss / Snooze) even when the device is locked or the app is in the background.
+          <strong>Foreground Service Audio Playback (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used only when a user-enabled Task Alarm rings or while you play offline Focus Timer ambient sounds in the background, keeping audio reliable with an active, user-controllable notification.
         </li>
         <li>
           <strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used after device reboot to restore your active local reminders and alarms.
         </li>
         <li>
-          <strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Requested only when you tap to record an Audio Voice Note. Audio is never recorded in the background and stays stored locally on your device.
+          <strong>Microphone &amp; Voice Alerts (<code>RECORD_AUDIO</code>):</strong> Microphone is accessed only when you tap Record to save an Audio Voice Note or custom notification voice alert. On-device generated spoken voice alerts and recorded audio files stay stored locally inside app storage and are never uploaded.
         </li>
         <li>
           <strong>Photos &amp; Images (Zero-Permission Android Photo Picker):</strong> Plan Karo uses Android's built-in <code>PickVisualMedia</code> photo picker without requesting broad media or external storage permissions. The App can access only the specific image you select.
@@ -357,7 +357,7 @@
     <section id="advertising" class="card">
       <h2>4. Advertising &amp; Third-Party SDKs (Google AdMob)</h2>
       <p>
-        Plan Karo uses <strong>Google AdMob</strong> to display banner and interstitial ads so core productivity features remain free to use. Where required by regional law (such as the EEA, UK, and Switzerland), Plan Karo uses Google's User Messaging Platform (UMP) consent dialog so you can choose your ad privacy preferences.
+        Plan Karo uses <strong>Google AdMob</strong> to display banner, interstitial, and optional user-initiated rewarded video ads (which temporarily unlock 12h–24h Ad-Free mode) so core productivity features remain accessible. Where required by regional law (such as the EEA, UK, and Switzerland), Plan Karo uses Google's User Messaging Platform (UMP) consent dialog so you can choose your ad privacy preferences.
       </p>
       <p>
         Google AdMob (and its mediation partners, if applicable) may automatically collect and process certain device and interaction information in accordance with Google's policies, including:
@@ -401,8 +401,8 @@
               <td>N/A (On-device)</td>
             </tr>
             <tr>
-              <td><strong>Voice Recordings &amp; Selected Photos</strong></td>
-              <td>Audio memos &amp; task/note attachments</td>
+              <td><strong>Voice Recordings, Custom Sounds &amp; Selected Photos</strong></td>
+              <td>Audio memos, custom voice alerts &amp; task/note attachments</td>
               <td>Stored locally on device only (not uploaded by developer)</td>
               <td>N/A (On-device)</td>
             </tr>
@@ -421,8 +421,9 @@
       <h2>6. Data Retention, User Controls &amp; Deletion</h2>
       <p>You have full control over your data in Plan Karo:</p>
       <ul>
-        <li><strong>In-App Deletion:</strong> You can edit or permanently delete any task, note, checklist, habit, routine, custom category, attached image, or voice note inside the App at any time. Deleting an item also deletes any unreferenced local image or audio files stored for that item.</li>
-        <li><strong>One-Tap In-App Local Wipe (Clear All Local Data):</strong> Under <strong>Profile &gt; Clear All Local Data</strong>, you can permanently erase all locally stored tasks, notes, habits, routines, custom categories, attached images, voice recordings, and alarm/app preferences in one action.</li>
+        <li><strong>Offline Backup &amp; Restore:</strong> You can export or restore an offline JSON backup file (including tasks, notes, habits, routines, and custom sounds/media) at any time via <strong>Profile &gt; Backup &amp; Restore</strong> using Android's system file picker—files go only where you choose.</li>
+        <li><strong>In-App Deletion:</strong> You can edit or permanently delete any task, note, checklist, habit, routine, custom category, custom sound, attached image, or voice note inside the App at any time. Deleting an item also deletes any unreferenced local image or audio files stored for that item.</li>
+        <li><strong>One-Tap In-App Local Wipe (Clear All Local Data):</strong> Under <strong>Profile &gt; Clear All Local Data</strong>, you can permanently erase all locally stored tasks, notes, habits, routines, custom categories, attached images, voice recordings, custom sounds, and alarm/app preferences in one action.</li>
         <li><strong>Device-Level Erasure:</strong> Because Plan Karo has no developer-hosted user accounts, clearing the App's data in Android Settings (<strong>App Info &gt; Storage &gt; Clear Data</strong>) or uninstalling Plan Karo also permanently removes all local databases, media files, and preferences from your device.</li>
         <li><strong>Permission Revocation:</strong> You can revoke Notification, Exact Alarm, or Microphone permissions anytime via Android System Settings or the Permissions section inside your Profile screen.</li>
         <li><strong>Support &amp; Privacy Requests:</strong> For questions about data handling or deletion, contact us at <a href="mailto:tawaseemakram@gmail.com">tawaseemakram@gmail.com</a>.</li>
@@ -458,7 +459,7 @@
     </section>
 
     <footer>
-      <p>&copy; 2026 Plan Karo. All rights reserved. • Effective Date: November 16, 2026</p>
+      <p>&copy; 2026 Plan Karo. All rights reserved. &bull; Effective Date: December 18, 2026</p>
     </footer>
   </main>
 </body>
