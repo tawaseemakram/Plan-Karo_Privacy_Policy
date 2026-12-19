@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Plan Karo</title>
-  <meta name="description" content="Official Google Play Privacy Policy for Plan Karo (com.aistudio.taskflow.mzrkqp) — Tasks, Daily Habits, Routines, Focus Timer, and Voice Notes." />
+  <meta name="description" content="Official Google Play Privacy Policy for Plan Karo (com.aistudio.taskflow.mzrkqp) — Tasks, Daily Habits, Routines, Focus Timer, Voice Notes, and Custom Voice Alerts." />
   <style>
     :root {
       --bg: #081214;
@@ -16,7 +16,6 @@
       --text-muted: #9eb5b9;
       --accent: #2dd4bf;
       --accent-soft: rgba(45, 212, 191, 0.14);
-      --accent-strong: #0d3b38;
       --badge-text: #99f6e4;
       --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
@@ -32,7 +31,6 @@
         --text-muted: #475569;
         --accent: #0f766e;
         --accent-soft: rgba(15, 118, 110, 0.08);
-        --accent-strong: #ccfbf1;
         --badge-text: #0f766e;
         --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
       }
@@ -195,10 +193,6 @@
       color: var(--text);
     }
 
-    li strong {
-      color: var(--text);
-    }
-
     .table-wrap {
       overflow-x: auto;
       margin-top: 12px;
@@ -275,7 +269,7 @@
         </div>
         <div class="meta-item">
           <strong>Effective Date</strong>
-          <span>December 18, 2026</span>
+          <span>December 19, 2026</span>
         </div>
         <div class="meta-item">
           <strong>Developer Contact</strong>
@@ -290,176 +284,142 @@
         <li><a href="#overview">1. Overview &amp; Scope</a></li>
         <li><a href="#local-storage">2. Information Stored Locally on Your Device</a></li>
         <li><a href="#permissions">3. App Permissions &amp; Device Access</a></li>
-        <li><a href="#advertising">4. Advertising &amp; Analytics (Google AdMob)</a></li>
+        <li><a href="#advertising">4. Advertising &amp; Consent (Google AdMob)</a></li>
         <li><a href="#data-safety">5. Google Play Data Safety Summary</a></li>
-        <li><a href="#retention-deletion">6. Data Retention, Controls &amp; Deletion</a></li>
+        <li><a href="#retention-deletion">6. Backup, Retention &amp; Deletion</a></li>
         <li><a href="#children">7. Children's Privacy</a></li>
-        <li><a href="#security-changes">8. Security &amp; Policy Updates</a></li>
-        <li><a href="#contact">9. Contact Us</a></li>
+        <li><a href="#updates-contact">8. Policy Updates &amp; Contact Us</a></li>
       </ul>
     </nav>
 
-    <section id="overview" class="card">
+    <section class="card" id="overview">
       <h2>1. Overview &amp; Scope</h2>
       <p>
-        Plan Karo ("we", "our", or "the App") is a personal productivity application designed to help you manage daily tasks, notes, checklists, habits, routines, focus sessions, voice memos, and reminders.
+        <strong>Plan Karo</strong> is a local-first productivity app for managing daily tasks, smart calendar events, notes, checklists, daily habits, routines, focus sessions, voice notes, and custom voice alerts.
       </p>
       <p>
-        We respect your privacy and follow a <strong>local-first architecture</strong>. Plan Karo does not require account registration or login, and we do not operate our own backend servers to collect, sell, rent, or trade your personal productivity records.
+        We do not require account creation or login, we do not upload your personal productivity records to our own servers, and we never sell, rent, or trade your personal information.
       </p>
     </section>
 
-    <section id="local-storage" class="card">
+    <section class="card" id="local-storage">
       <h2>2. Information Stored Locally on Your Device</h2>
       <p>
-        All personal productivity content you create in Plan Karo is stored locally on your Android device inside application-private storage (Android Room SQLite database, DataStore, and private SharedPreferences):
+        All content you create in Plan Karo is saved privately on your device using an OS-protected SQLite database (Room), DataStore/SharedPreferences, and app-private storage directories:
       </p>
       <ul>
-        <li><strong>Tasks, Categories &amp; Schedules:</strong> Task titles, notes, priorities, custom categories, due dates, repeat schedules, completion status, Home Screen Widget summaries, and reminder/alarm preferences.</li>
-        <li><strong>Notes &amp; Checklists:</strong> Personal notes, checklist items, and any action items you save.</li>
-        <li><strong>Daily Habits &amp; Routines:</strong> Habit definitions, streaks, check-in records, and Morning/Afternoon/Evening routine settings.</li>
-        <li><strong>Voice Notes, Custom Sounds &amp; Attached Images:</strong> Audio voice notes, custom notification/alarm audio tones, on-device generated spoken voice alerts, and copies of photos you choose via the Android Photo Picker.</li>
-        <li><strong>App Preferences &amp; Security:</strong> Legal acceptance status, alarm customization, Focus Timer stats, optional device-lock setting (using your Android device lock screen without storing PIN/biometric data), and notification preferences.</li>
+        <li><strong>Tasks, Notes &amp; Checklists:</strong> Titles, descriptions, subtasks, priorities, categories, repeat schedules, reminders, pinned status, colors, and Home Screen Widget summaries.</li>
+        <li><strong>Habits, Routines &amp; Progress:</strong> Daily habit targets, streaks, rest/off days, scheduled routines, Focus Timer sessions, and achievement progress.</li>
+        <li><strong>Profile &amp; Preferences:</strong> Optional display name, avatar/photo, daily task target, Light/Dark theme, notification toggles, and alarm customization settings.</li>
+        <li><strong>Media &amp; Custom Sounds:</strong> Attached photos, local audio voice notes, custom recorded voice alerts, imported alert tones, and on-device generated spoken voice alerts (WAV files).</li>
       </ul>
-      <p>
-        If you enable Android system backup on your device, Android OS Backup may back up eligible local app data to your personal Google Drive under Google's standard Android backup controls.
-      </p>
+      <div class="callout">
+        <strong>Android OS Auto Backup / Device Transfer:</strong> Android Auto Backup is enabled by default so your operating system may back up app records to your own Google account according to your device's Android Backup settings. Security/lock preferences, permission flags, and ad-free pass state are excluded from backup.
+      </div>
     </section>
 
-    <section id="permissions" class="card">
+    <section class="card" id="permissions">
       <h2>3. App Permissions &amp; Device Access</h2>
-      <p>Plan Karo requests only permissions strictly required to deliver its features:</p>
       <ul>
-        <li>
-          <strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only to show your scheduled task reminders, daily habit/routine alerts, Focus Timer completions, and optional daily check-in or special-day notifications.
-        </li>
-        <li>
-          <strong>Exact Alarms, Wake Lock &amp; Vibration (<code>SCHEDULE_EXACT_ALARM</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Used solely to trigger timely task, habit, and routine reminders when you enable them.
-        </li>
-        <li>
-          <strong>Foreground Service Audio Playback (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used only when a user-enabled Task Alarm rings or while you play offline Focus Timer ambient sounds in the background, keeping audio reliable with an active, user-controllable notification.
-        </li>
-        <li>
-          <strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used after device reboot to restore your active local reminders and alarms.
-        </li>
-        <li>
-          <strong>Microphone &amp; Voice Alerts (<code>RECORD_AUDIO</code>):</strong> Microphone is accessed only when you tap Record to save an Audio Voice Note or custom notification voice alert. On-device generated spoken voice alerts and recorded audio files stay stored locally inside app storage and are never uploaded.
-        </li>
-        <li>
-          <strong>Photos &amp; Images (Zero-Permission Android Photo Picker):</strong> Plan Karo uses Android's built-in <code>PickVisualMedia</code> photo picker without requesting broad media or external storage permissions. The App can access only the specific image you select.
-        </li>
-        <li>
-          <strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for loading advertisements via Google AdMob.
-        </li>
+        <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Used solely to deliver your scheduled task reminders, loud Task Alarms, daily habit and routine reminders, Focus Timer completion alerts, upcoming day alerts, and optional 3x daily check-in nudges (8:00 AM, 2:00 PM, and 8:00 PM). Boot receiver reschedules your pending reminders after a phone restart.</li>
+        <li><strong>Foreground Service — Media Playback (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Used only when a user-enabled Task Alarm rings or while you play offline Focus Timer ambient sounds in the background, keeping audio reliable with an active notification and playback controls.</li>
+        <li><strong>Microphone &amp; Voice Alerts (<code>RECORD_AUDIO</code>):</strong> Microphone is accessed only when you tap Record to save an Audio Voice Note or custom notification voice alert. On-device generated spoken voice alerts (created using Android's built-in Text-to-Speech engine) and recorded audio files stay stored locally inside private app storage and are never uploaded by Plan Karo.</li>
+        <li><strong>Voice-to-Text Typing:</strong> When you tap the voice typing button, Plan Karo opens your device's system speech recognition prompt (<code>RecognizerIntent</code>), which processes spoken input under your operating system or speech provider's privacy terms.</li>
+        <li><strong>Photos &amp; Camera (Zero Broad Storage Permissions):</strong> Choosing from Gallery/Files uses the zero-permission Android Photo Picker so Plan Karo only reads the specific image you pick. Taking a live photo launches your phone's system Camera app via a zero-permission capture intent (<code>TakePicture</code>) and saves only the photo you confirm locally inside app storage.</li>
+        <li><strong>App Lock &amp; Biometrics:</strong> App Lock uses your Android system lock screen or biometric prompt only. Plan Karo never sees, accesses, or stores your PIN, pattern, password, or fingerprint.</li>
+        <li><strong>Sharing (Android Sharesheet):</strong> When you tap Share on a task, daily plan, or note, formatted text is passed via Android's Sharesheet strictly to the app you choose.</li>
+        <li><strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used by Google AdMob and Google User Messaging Platform (UMP) to load ads, verify connectivity, and present privacy consent options where required.</li>
       </ul>
     </section>
 
-    <section id="advertising" class="card">
-      <h2>4. Advertising &amp; Third-Party SDKs (Google AdMob)</h2>
+    <section class="card" id="advertising">
+      <h2>4. Advertising &amp; Consent (Google AdMob)</h2>
       <p>
-        Plan Karo uses <strong>Google AdMob</strong> to display banner, interstitial, and optional user-initiated rewarded video ads (which temporarily unlock 12h–24h Ad-Free mode) so core productivity features remain accessible. Where required by regional law (such as the EEA, UK, and Switzerland), Plan Karo uses Google's User Messaging Platform (UMP) consent dialog so you can choose your ad privacy preferences.
+        Plan Karo displays banner, interstitial, and optional user-initiated rewarded video ads (which temporarily pause banner and popup ads for 12 hours, stackable up to 24 hours max) through <strong>Google AdMob</strong> to keep core features free and accessible.
       </p>
       <p>
-        Google AdMob (and its mediation partners, if applicable) may automatically collect and process certain device and interaction information in accordance with Google's policies, including:
+        Google AdMob may collect device advertising identifiers, coarse IP-based location, and ad interaction/diagnostic information in accordance with Google's Privacy Policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
       </p>
-      <ul>
-        <li>Google Advertising ID (<code>AD_ID</code>) and app set ID.</li>
-        <li>IP address (which may be used to estimate general/coarse location such as city or country).</li>
-        <li>Device model, OS version, language, app version, crash/performance diagnostics, and ad interaction metrics (views, clicks, impressions).</li>
-      </ul>
       <p>
-        You can reset your Advertising ID or opt out of personalized advertising anytime in your Android device settings under <strong>Settings &gt; Google &gt; Ads</strong> (or <strong>Settings &gt; Privacy &gt; Ads</strong>).
+        Where required by law (such as EEA, UK, and Switzerland), Google's UMP consent prompt lets you manage ad personalization choices. You can also revisit your consent preferences anytime from <strong>Profile &gt; Ad Privacy &amp; Consent</strong> when available in your region.
       </p>
-      <p>Learn more about how Google handles advertising data:</p>
-      <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
-        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Sites or Apps That Use Our Services</a></li>
-        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob Privacy &amp; User Consent Information</a></li>
-      </ul>
     </section>
 
-    <section id="data-safety" class="card">
+    <section class="card" id="data-safety">
       <h2>5. Google Play Data Safety Summary</h2>
-      <p>
-        The summary below reflects how data is handled by Plan Karo and integrated third-party SDKs:
-      </p>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Data Category</th>
-              <th>Purpose</th>
-              <th>Where Processed / Shared</th>
-              <th>Encrypted in Transit</th>
+              <th>Collected / Shared</th>
+              <th>Purpose &amp; Storage</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Tasks, Notes, Habits &amp; Routines</strong></td>
-              <td>Core app functionality &amp; local reminders</td>
-              <td>Stored locally on device only (not collected by developer)</td>
-              <td>N/A (On-device)</td>
+              <td>Tasks, Notes, Checklists, Habits, Routines &amp; Local Media</td>
+              <td>Not collected by developer servers</td>
+              <td>Stored locally on your device (Room SQLite &amp; private app storage). Backed up only if you export a JSON file or enable Android OS Auto Backup.</td>
             </tr>
             <tr>
-              <td><strong>Voice Recordings, Custom Sounds &amp; Selected Photos</strong></td>
-              <td>Audio memos, custom voice alerts &amp; task/note attachments</td>
-              <td>Stored locally on device only (not uploaded by developer)</td>
-              <td>N/A (On-device)</td>
+              <td>Recorded Audio Notes, Custom Voice Alerts &amp; TTS Voice Clips</td>
+              <td>Not collected by developer servers</td>
+              <td>Stored privately inside app storage on your device and deleted when removed or cleared.</td>
             </tr>
             <tr>
-              <td><strong>Device IDs, Coarse Location &amp; Ad Diagnostics</strong></td>
-              <td>Advertising &amp; fraud prevention</td>
-              <td>Collected by Google AdMob SDK</td>
-              <td>Yes (HTTPS/TLS)</td>
+              <td>Device or Other IDs (Advertising ID)</td>
+              <td>Collected &amp; shared via Google AdMob</td>
+              <td>Advertising, frequency capping, fraud prevention, and analytics (encrypted in transit).</td>
+            </tr>
+            <tr>
+              <td>Approximate Location (IP-based)</td>
+              <td>Collected &amp; shared via Google AdMob</td>
+              <td>Ad serving and regional consent compliance (encrypted in transit).</td>
+            </tr>
+            <tr>
+              <td>App Interactions &amp; Ad Diagnostics</td>
+              <td>Collected &amp; shared via Google AdMob</td>
+              <td>Ad performance, crash/reliability diagnostics, and fraud prevention (encrypted in transit).</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section id="retention-deletion" class="card">
-      <h2>6. Data Retention, User Controls &amp; Deletion</h2>
-      <p>You have full control over your data in Plan Karo:</p>
+    <section class="card" id="retention-deletion">
+      <h2>6. Backup, Retention &amp; Deletion</h2>
+      <p>
+        You have complete control over your data:
+      </p>
       <ul>
-        <li><strong>Offline Backup &amp; Restore:</strong> You can export or restore an offline JSON backup file (including tasks, notes, habits, routines, and custom sounds/media) at any time via <strong>Profile &gt; Backup &amp; Restore</strong> using Android's system file picker—files go only where you choose.</li>
-        <li><strong>In-App Deletion:</strong> You can edit or permanently delete any task, note, checklist, habit, routine, custom category, custom sound, attached image, or voice note inside the App at any time. Deleting an item also deletes any unreferenced local image or audio files stored for that item.</li>
-        <li><strong>One-Tap In-App Local Wipe (Clear All Local Data):</strong> Under <strong>Profile &gt; Clear All Local Data</strong>, you can permanently erase all locally stored tasks, notes, habits, routines, custom categories, attached images, voice recordings, custom sounds, and alarm/app preferences in one action.</li>
-        <li><strong>Device-Level Erasure:</strong> Because Plan Karo has no developer-hosted user accounts, clearing the App's data in Android Settings (<strong>App Info &gt; Storage &gt; Clear Data</strong>) or uninstalling Plan Karo also permanently removes all local databases, media files, and preferences from your device.</li>
-        <li><strong>Permission Revocation:</strong> You can revoke Notification, Exact Alarm, or Microphone permissions anytime via Android System Settings or the Permissions section inside your Profile screen.</li>
-        <li><strong>Support &amp; Privacy Requests:</strong> For questions about data handling or deletion, contact us at <a href="mailto:tawaseemakram@gmail.com">tawaseemakram@gmail.com</a>.</li>
+        <li><strong>Offline JSON Backup &amp; Restore:</strong> From <strong>Profile &gt; Backup &amp; Restore</strong>, you can export or restore a single <code>.json</code> backup file via Android's system file picker. Backups can include tasks, notes, habits, routines, categories, profile details, theme, alarm/notification preferences, custom sounds, and embedded photos or voice notes. Backup files go only where you choose to save them.</li>
+        <li><strong>Delete Individual Items:</strong> Edit or delete any task, note, voice note, habit, routine, or custom sound directly inside the app.</li>
+        <li><strong>Erase Everything:</strong> Permanently wipe all local records, media, custom sounds, and preferences anytime via <strong>Profile &gt; Clear All Local Data</strong>, clearing Android app storage, or uninstalling Plan Karo.</li>
       </ul>
     </section>
 
-    <section id="children" class="card">
+    <section class="card" id="children">
       <h2>7. Children's Privacy</h2>
       <p>
-        Plan Karo is not directed to children under the age of 13 (or the minimum age required for digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information through an integrated third-party service, please contact us at <a href="mailto:tawaseemakram@gmail.com">tawaseemakram@gmail.com</a> so we can assist promptly.
+        Plan Karo is a general-audience productivity application and is not specifically directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal data to a third-party SDK through the app, please contact us so we can assist promptly.
       </p>
     </section>
 
-    <section id="security-changes" class="card">
-      <h2>8. Security &amp; Policy Updates</h2>
+    <section class="card" id="updates-contact">
+      <h2>8. Policy Updates &amp; Contact Us</h2>
       <p>
-        We rely on Android OS application sandboxing for on-device records and HTTPS/TLS encryption for network communications with Google AdMob. No method of electronic storage or transmission is 100% immune to risk, so please keep your device OS updated and protected with a screen lock.
+        This Privacy Policy is effective as of <strong>December 19, 2026</strong>. We may update it from time to time ahead of new features or policy requirements. Updated versions will be posted on this page and reflected inside the app.
       </p>
       <p>
-        We may update this Privacy Policy periodically to reflect app improvements, SDK updates, or legal requirements. Changes take effect once posted on this page with an updated <strong>Effective Date</strong>.
+        For privacy inquiries, data deletion assistance, or Google Play support, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:tawaseemakram@gmail.com">tawaseemakram@gmail.com</a>
       </p>
-    </section>
-
-    <section id="contact" class="card">
-      <h2>9. Contact Us</h2>
-      <p>
-        If you have any questions, concerns, or requests regarding this Privacy Policy or Plan Karo's data practices, please contact the developer:
-      </p>
-      <ul>
-        <li><strong>Developer Email:</strong> <a href="mailto:tawaseemakram@gmail.com">tawaseemakram@gmail.com</a></li>
-        <li><strong>App:</strong> Plan Karo (<code>com.aistudio.taskflow.mzrkqp</code>)</li>
-      </ul>
     </section>
 
     <footer>
-      <p>&copy; 2026 Plan Karo. All rights reserved. &bull; Effective Date: December 18, 2026</p>
+      <p>&copy; 2026 Plan Karo (<code>com.aistudio.taskflow.mzrkqp</code>). All rights reserved.</p>
     </footer>
   </main>
 </body>
